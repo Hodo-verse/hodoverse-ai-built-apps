@@ -58,6 +58,20 @@ The production app source is not fully public because some projects involve heal
 
 The gap this work explores is simple: many real-world problems are understood best by domain experts who cannot code. Claude let me become a builder without pretending to be a professional engineer.
 
+## Claude For Open Source Fit
+
+This is not submitted as a conventional open-source dependency with downloads, stars, or dependent repositories.
+
+It is a representative public repository for the "doesn't quite fit" path of the Claude for Open Source program: a maintained, non-sensitive record of how Claude enables a domain expert to turn real healthcare-adjacent knowledge into working software while keeping safety-critical facts outside the AI layer.
+
+The public value of this repository is the documented pattern:
+
+- domain expert as product owner and reviewer,
+- Claude as engineering layer,
+- public/official data as source of truth,
+- AI assistance bounded by safety rules,
+- and healthcare-adjacent software built without exposing private clinical or personal code.
+
 ## Claude's Role
 
 I do not simply prompt and paste. I provide the rules and constraints, then verify the result.

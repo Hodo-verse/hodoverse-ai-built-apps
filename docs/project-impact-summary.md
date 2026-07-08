@@ -13,6 +13,10 @@ The Hodoverse app family includes:
 
 Project family page: https://sites.google.com/view/hodoverse
 
+Representative public repo: https://github.com/Hodo-verse/hodoverse-ai-built-apps
+
+This repository is intentionally documentation-first. It exists because the production app source includes healthcare-adjacent logic, personal workflows, and release code that should not all be published casually. The public artifact is the safety model, process record, and non-sensitive architecture pattern.
+
 ## Who It Serves
 
 The projects target people and workflows often underserved by generic software:
@@ -34,6 +38,12 @@ This work starts from the opposite direction:
 - and human domain review keeps the project grounded in reality.
 
 That pattern is especially important in healthcare-adjacent projects, where the hard part is often not the code but knowing what the code must never get wrong.
+
+## Why This Fits The "Doesn't Quite Fit" Path
+
+This project does not meet the normal open-source dependency thresholds. It should be evaluated through a different lens: whether Claude is enabling work that would otherwise not exist, and whether the work is being maintained with enough responsibility to be worth supporting.
+
+The evidence here is not package-download volume. It is a maintained family of apps, a public project page, an App Store release, three TestFlight-stage products, and documented safety boundaries for AI-assisted healthcare-adjacent software.
 
 ## Safety And Responsibility
 

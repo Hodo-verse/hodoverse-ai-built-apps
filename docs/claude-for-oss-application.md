@@ -13,6 +13,10 @@ I am a hospital pharmacist in South Korea. Over the past year, working almost en
 
 Project family: https://sites.google.com/view/hodoverse
 
+Representative public repo: https://github.com/Hodo-verse/hodoverse-ai-built-apps
+
+I selected this repository because the production app source contains healthcare-adjacent logic, private workflows, and App Store/TestFlight code that I cannot responsibly publish in full. This repo is the public, non-sensitive record of the project family, the safety architecture, and the AI-assisted development pattern.
+
 The people who depend on these projects are not yet a large open-source ecosystem. They are the kinds of users often underserved by software: hospital workers with complex scheduling rules, patients who need safer medication information, and individuals trying to manage health, money, and work through practical tools.
 
 The gap this fills is that many real-world problems are understood best by domain experts who cannot code. Claude let me become a builder without pretending to be an engineer. I supply the clinical constraints, workflow rules, and safety checks; Claude helps turn them into software. I catch the errors Claude cannot know from code alone: wrong units, unsafe assumptions, medication-label contradictions, exchange-rate mistakes, and workflow edge cases.
@@ -36,5 +40,7 @@ Longer term, I would also like to share what I safely can from this process: doc
 I know I do not fit the usual profile for this program. I am not a traditional open-source maintainer, and I do not want to pretend otherwise.
 
 But I am applying through the "doesn't quite fit" path because Claude has become my entire engineering team. It has allowed me, a hospital pharmacist with no formal software-engineering background, to build real iOS apps from domain knowledge that would otherwise stay trapped in notes, spreadsheets, and personal workflows.
+
+I am not trying to claim open-source scale I have not earned. I am trying to show another kind of impact: Claude enabling a non-coder with real domain responsibility to build, test, and document practical software while preserving human review and safety boundaries.
 
 If Claude for Open Source is partly about supporting the people who expand what software can be and who gets to build it, I hope my work is worth considering.
