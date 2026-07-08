@@ -45,6 +45,8 @@ A running app for route planning and fatigue-aware coaching.
 
 Project family page: https://sites.google.com/view/hodoverse
 
+GitHub repository: https://github.com/Hodo-verse/hodoverse-ai-built-apps
+
 ## Why This Repository Exists
 
 The production app source is not fully public because some projects involve healthcare safety, private workflows, App Store/TestFlight code, and personal systems. This repository documents the public, non-sensitive part of the work:
